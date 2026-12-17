@@ -1,0 +1,12 @@
+# Configuración del agente de Proxmox. Copia este archivo como config.txt y pon tu secreto. No subas nunca config.txt a GitHub: contiene la llave de tu servidor.
+
+# Dirección de Proxmox (la que sale en la ventana de la máquina virtual)
+PROXMOX_URL=https://192.168.0.200:8006
+
+# Token de la API. Formato: root@pam!agente=EL-SECRETO
+# Sustituye PEGA-AQUI-EL-SECRETO por el Secret que te dio Proxmox al crear el token.
+PROXMOX_TOKEN=root@pam!agente=PEGA-AQUI-EL-SECRETO
+
+# Modelo local de Ollama
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=qwen3:4b-instruct

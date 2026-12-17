@@ -1,0 +1,21 @@
+AGENTE PROXMOX (JavaScript + modelo local de Ollama)
+
+1. En Proxmox: Datacenter > Permissions > API Tokens > Add
+   User: root@pam   Token ID: agente   DESMARCA "Privilege Separation"
+   Copia el Secret (solo se muestra una vez).
+
+2. Abre config.txt (notepad config.txt) y cambia PEGA-AQUI-EL-SECRETO por ese Secret.
+
+3. En una terminal, dentro de esta carpeta:
+     node --env-file=config.txt agente-proxmox.mjs
+
+4. Prueba a pedirle:
+     ¿Cómo está el servidor?
+     ¿Qué máquinas hay?
+     ¿Qué plantillas de contenedor hay disponibles?
+     Descarga la plantilla de Debian 12
+     Crea un contenedor Debian llamado pruebas con 512 MB de RAM
+     Apaga el contenedor pruebas
+
+Lo que cambia algo (encender, apagar, crear, descargar) siempre te pregunta (s/n) antes.
+El agente no puede borrar máquinas: eso se hace desde la web de Proxmox.
