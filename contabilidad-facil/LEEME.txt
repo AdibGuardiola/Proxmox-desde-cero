@@ -1,0 +1,23 @@
+CONTABILIDAD FÁCIL
+==================
+Una web muy sencilla: añadir ingresos y gastos, verlos en una lista y ver el saldo.
+Los datos se guardan en el archivo datos.json (lo crea la web sola).
+
+codigo\
+  package.json        la única librería: express
+  server.js           el servidor (3 rutas: ver, añadir, borrar)
+  public\index.html   la página
+  public\estilos.css  el diseño
+  public\app.js       el JavaScript del navegador
+
+PROBARLA EN TU ORDENADOR (terminal de VS Code):
+  cd $HOME\Desktop\contabilidad-facil\codigo
+  npm install
+  node server.js
+  y abre http://localhost:3000   (para pararla: Ctrl+C)
+
+PONERLA EN EL SERVIDOR PROXMOX (PowerShell):
+  scp "$HOME\Desktop\contabilidad-facil\instalar-conta-facil.sh" root@192.168.0.200:/root/
+  ssh root@192.168.0.200 "bash /root/instalar-conta-facil.sh"
+  y abre http://192.168.0.200:3000
+  (Para la contabilidad completa y usa su puerto; sus datos no se borran.)
