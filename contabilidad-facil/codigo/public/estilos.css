@@ -1,0 +1,65 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 0 15px;
+  background: #f4f6f8;
+  color: #222;
+}
+
+h1 { text-align: center; }
+
+/* Las tres cajas de totales */
+.totales {
+  display: flex;
+  gap: 10px;
+}
+.totales div {
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+.totales strong {
+  display: block;
+  font-size: 1.4em;
+  margin-top: 5px;
+}
+
+/* El formulario */
+form {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0;
+}
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+}
+#concepto { flex: 1; }
+#importe { width: 110px; }
+button {
+  background: #2f6fed;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* La lista de movimientos */
+ul { list-style: none; padding: 0; }
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+}
+li span { flex: 1; }
+li button { background: #eee; color: #555; padding: 4px 9px; }
+.ingreso strong { color: green; }
+.gasto strong { color: crimson; }

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi contabilidad</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>💰 Mi contabilidad</h1>
+
+  <!-- Los tres totales -->
+  <section class="totales">
+    <div>Ingresos <strong id="ingresos">0 €</strong></div>
+    <div>Gastos <strong id="gastos">0 €</strong></div>
+    <div>Saldo <strong id="saldo">0 €</strong></div>
+  </section>
+
+  <!-- Formulario para añadir un movimiento -->
+  <form id="formulario">
+    <input id="concepto" placeholder="Concepto (ej. Supermercado)" required>
+    <input id="importe" type="number" step="0.01" min="0.01" placeholder="Importe €" required>
+    <select id="tipo">
+      <option value="gasto">Gasto</option>
+      <option value="ingreso">Ingreso</option>
+    </select>
+    <button>Añadir</button>
+  </form>
+
+  <!-- Aquí aparecen los movimientos -->
+  <ul id="lista"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
